@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #121212;
+  color: white;
+}
+
+.navbar {
+  background: #1f1f1f;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: #1e1e1e;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.container h1 {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+}
+
+.input-section input {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+}
+
+.input-section button {
+  padding: 14px 18px;
+  border: none;
+  background: #6200ea;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.strength-section {
+  margin-top: 25px;
+}
+
+.meter {
+  width: 100%;
+  height: 14px;
+  background: #333;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.meter-fill {
+  height: 100%;
+  transition: 0.3s;
+}
+
+.meter-fill.weak {
+  background: red;
+}
+
+.meter-fill.medium {
+  background: orange;
+}
+
+.meter-fill.strong {
+  background: limegreen;
+}
+
+.suggestions {
+  margin-top: 25px;
+}
+
+.suggestions ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.suggestions li {
+  margin-bottom: 8px;
+}
+
+.good {
+  color: limegreen;
+  margin-top: 10px;
+}
+
+.generator {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.generator button {
+  padding: 14px 20px;
+  border: none;
+  background: #03dac6;
+  color: black;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .input-section {
+    flex-direction: column;
+  }
+}
+.suggested-password {
+  margin-top: 25px;
+  padding: 15px;
+  background: #2a2a2a;
+  border-radius: 10px;
+}
+
+.suggested-password h3 {
+  margin-bottom: 10px;
+}
+
+.suggested-password p {
+  color: #03dac6;
+  font-weight: bold;
+  word-break: break-all;
+}
+
+.uniqueness-box {
+  margin-top: 25px;
+  padding: 15px;
+  background: #252525;
+  border-radius: 10px;
+}
+
+.uniqueness-box h3 {
+  margin-bottom: 10px;
+}
+
+.uniqueness-box p {
+  margin-bottom: 8px;
+}
